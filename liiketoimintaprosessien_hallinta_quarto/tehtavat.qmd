@@ -21,10 +21,6 @@ Pohdi edellisen perusteella seuraavia kysymyksiä:
 
 ## Tehtävä 2
 
-Selvitä, mitä tarkoittaa digitaalinen kaksonen eli digital twin. Liittyykö se prosessisimulointiin, ja jos liittyy, niin miten?
-
-## Tehtävä 3
-
 Seuraavassa on esimerkki asiakastilauksia käsittelevässä roolissa työskentelevän henkilön haastattelusta. Haastattelu liittyy elektroniikkatuotteita myyvän verkkokaupan tilauskäsittelyprosessiin. Tutustu haastattelun transkriptioon ja laadi vuokaavio tai BPMN-malli prosessin nykytilasta. Nosta esille tunnistettavat kehittämiskohteet ja mieti, miten niihin voitaisiin reagoida.
 
 **Milloin prosessi käynnistyy tai mikä sen käynnistää?**
@@ -93,9 +89,13 @@ Osittain kyllä, mutta parannettavaakin löytyy. Tilaustenhallinta- ja ERP-järj
 
 Pääosin kyllä, mutta sesonkiaikoina resurssit ovat tiukoilla. Normaalikuormalla prosessi toimii sujuvasti, mutta kampanja- ja kausisesongeissa tarvitaan lisähenkilöstöä, josta sitten taas seuraa kaikenlaisia ongelmia, kuten äsken jo vähän kerroin. Logistiikkakumppaneiden kapasiteetti on joskus pullonkaula, erityisesti kuljetusten noutojen ja toimitusten osalta. IT-tuki ja järjestelmäkehitysresurssit ovat rajallisia, mikä hidastaa teknologisten parannusten toteutusta, vaikka pistemäiset vikatilanteet kyllä saadaankin tyypillisesti korjattua todella nopeasti.
 
-## Tehtävä 4
+## Tehtävä 3
 
 Piirrä luvun 3 tapahtumalokiesimerkin (@tbl-tapahtumaloki) perusteella hahmotelma sydänpäivystyksen prosessikulusta. Huomaa, että lokissa on esitetty ainoastaan yksi potilastapaus. Mieti, mitä vaihtoehtoisia kulkuja prosessiin voi liittyä.
+
+## Tehtävä 4
+
+Kuvitellaan tilanne, jossa erään kunnan viranomaisen rakennuslupia käsittelevän prosessin tuottamista päätöksistä valitetaan lähes 20 prosentissa tapauksista. Kuinka lähtisit purkamaan tilannetta ja selvittämään, mistä asiakkaiden tyytymättömyys johtuu?
 
 ## Tehtävä 5
 
@@ -105,15 +105,15 @@ Seuraavassa BPMN-mallissa esitetään perunankuorinnan prosessi. Millä mittarei
 
 ## Tehtävä 6
 
-Kuvitellaan tilanne, jossa erään kunnan viranomaisen rakennuslupia käsittelevän prosessin tuottamista päätöksistä valitetaan lähes 20 prosentissa tapauksista. Kuinka lähtisit purkamaan tilannetta ja selvittämään, mistä asiakkaiden tyytymättömyys johtuu?
+Tuttavasi on asettanut tavoitteekseen katsoa mahdollisimman lyhyessä ajassa 50 sellaista elokuvaa, jotka hän kokee katselun jälkeen erinomaisiksi. Suunnittele tätä tavoitetta tukevat prosessimittarit, joiden avulla tuttavasi voi seurata edistymistään ja tarvittaessa optimoida suoritustaan projektin edetessä.
 
 ## Tehtävä 7
 
-Tuttavasi on asettanut tavoitteekseen katsoa mahdollisimman lyhyessä ajassa 50 sellaista elokuvaa, jotka hän kokee katselun jälkeen erinomaisiksi. Suunnittele tätä tavoitetta tukevat prosessimittarit, joiden avulla tuttavasi voi seurata edistymistään ja tarvittaessa optimoida suoritustaan projektin edetessä.
+Mieti, millaisia mittareita voitaisiin käyttää erilaisia tietotyön asiantuntijatehtävien prosesseja mitattaessa?
 
 ## Tehtävä 8
 
-Mieti, millaisia mittareita voitaisiin käyttää erilaisia tietotyön asiantuntijatehtävien prosesseja mitattaessa?
+Keksi muutama hyödyllinen prosessien hallintaa tai analysointia tukeva näkymä, jotka voitaisiin rakentaa kokonaisarkkitehtuuri-informaation perusteella. Näkymät voivat olla esimerkiksi lämpökartta- tai liikennevalotyylisiä, kojetaulutyyppisiä mittaristoja, numeerisia yhteenvetoja, eri arkkitehtuurinäkökulmia yhdistäviä graafisia malleja tai muita vastaavia.
 
 ## Tehtävä 9
 
@@ -167,47 +167,43 @@ Laske uuden työntekijän rekrytoinnin prosessille kunkin tehtävän ES-, EF-, L
 
 ## Tehtävä 13
 
-Keksi muutama hyödyllinen prosessien hallintaa tai analysointia tukeva näkymä, jotka voitaisiin rakentaa kokonaisarkkitehtuuri-informaation perusteella. Näkymät voivat olla esimerkiksi lämpökartta- tai liikennevalotyylisiä, kojetaulutyyppisiä mittaristoja, numeerisia yhteenvetoja, eri arkkitehtuurinäkökulmia yhdistäviä graafisia malleja tai muita vastaavia.
+Anna tehtävän 2 haastattelutranskriptio jollekin kielimallille ja pyydä sitä tunnistamaan prosessin vaiheet, roolit, päätöskohdat sekä virhe- ja poikkeustilanteet. Vertaa tulosta omaan ratkaisuusi. Mitä kielimalli tunnisti oikein, mitä se jätti huomiotta ja mitä se keksi, vaikka sitä ei aineistossa ollut? Jos mahdollista, tee sama kahdella eri kielimallilla ja vertaa niiden tuloksia keskenään.
 
 ## Tehtävä 14
 
-Anna tehtävän 3 haastattelutranskriptio jollekin kielimallille ja pyydä sitä tunnistamaan prosessin vaiheet, roolit, päätöskohdat sekä virhe- ja poikkeustilanteet. Vertaa tulosta omaan ratkaisuusi. Mitä kielimalli tunnisti oikein, mitä se jätti huomiotta ja mitä se keksi, vaikka sitä ei aineistossa ollut? Jos mahdollista, tee sama kahdella eri kielimallilla ja vertaa niiden tuloksia keskenään.
-
-## Tehtävä 15
-
 Anna jokin tekemäsi monimutkaisempi BPMN-malli kielimallille joko kuvana tai .bpmn-tiedostona (BPMN XML) ja pyydä sitä arvioimaan mallin oikeellisuutta ja ymmärrettävyyttä Mendlingin ym. [-@mendling2010seven] seitsemän mallinnusohjeen (7PMG) valossa. Tarkista arvio itse: mitkä kielimallin huomioista pitivät paikkansa ja mitkä olivat virheellisiä? Kuinka paljon työtä arvion tarkistaminen vaati verrattuna siihen, että olisit arvioinut mallin itse? Jos mahdollista, tee sama kahdella eri kielimallilla ja vertaa tuloksia.
 
-## Tehtävä 16 (essee)
+## Tehtävä 15 (essee)
 
 Organisaation toimintaa voidaan tarkastella esimerkiksi funktioina (osastot ja yksiköt), projekteina tai prosesseina. Valitse jokin tuntemasi organisaatio, esimerkiksi oma työpaikkasi, oppilaitoksesi tai harrastusseurasi, ja pohdi, mitä etuja ja haittoja sen toiminnan tarkastelusta prosessien kautta olisi. Mitkä organisaation toiminnoista ovat luontevimmin prosesseja, mitkä projekteja ja mitkä funktioita? Mitä muuttuisi, jos organisaatioon nimettäisiin prosessinomistajat?
 
 Laajuus 2–3 sivua. Käytä vähintään kolmea lähdettä, joista ainakin yksi on kirjan lähdeluettelon ulkopuolelta.
 
-## Tehtävä 17 (essee)
+## Tehtävä 16 (essee)
 
 ”*You get what you measure.*” Kirjoita essee prosessimittareiden haitallisista sivuvaikutuksista. Kuvaa vähintään kaksi esimerkkiä, joissa mittari ohjaa toimintaa ei-toivottuun suuntaan. Esimerkit voivat olla omasta kokemuksestasi, uutisista tai tutkimuskirjallisuudesta. Selvitä, mitä tarkoittaa Goodhartin laki, ja pohdi, miten mittaristo voidaan suunnitella niin, että sen 'väärinkäyttö' on mahdollisimman vaikeaa.
 
 Laajuus 2–3 sivua.
 
-## Tehtävä 18 (essee)
+## Tehtävä 17 (essee)
 
 Vertaa prosessien jatkuvaa parantamista (BPI, PDCA, kaizen) ja radikaalia uudistamista (BPR). Millaisissa tilanteissa toinen lähestymistapa on toista parempi? Pohdi erityisesti toiminnanohjausjärjestelmän (ERP) käyttöönottoa: onko se luonteeltaan jatkuvaa parantamista, radikaalia uudistamista vai jotain muuta? Kumpaa tulisi muuttaa, prosesseja vai järjestelmää, kun ne eivät sovi yhteen?
 
 Laajuus 2–3 sivua.
 
-## Tehtävä 19 (essee)
+## Tehtävä 18 (essee)
 
 Valitse jokin organisaation tukiprosessi, esimerkiksi palkanlaskenta, IT-tuki, siivous tai rekrytointi. Arvioi luvussa 4 esitellyn McIvorin viitekehyksen avulla, kannattaisiko prosessi ulkoistaa. Käsittele ainakin seuraavia näkökulmia: prosessin kriittisyys ja kytkökset ydinprosesseihin, kustannukset, osaaminen ja sen säilyminen, tietosuoja sekä palvelun takaisinoton (insourcing) mahdollisuus.
 
 Laajuus 2–3 sivua.
 
-## Tehtävä 20 (essee)
+## Tehtävä 19 (essee)
 
 BPMN-mallit kuvaavat prosessin työnkulun tarkasti, mutta eivät juurikaan kerro, mihin prosessi liittyy organisaation kokonaisuudessa. Pohdi kokonaisarkkitehtuurin ja ArchiMaten roolia prosessien hallinnassa. Millaisiin kysymyksiin arkkitehtuurimallit vastaavat paremmin kuin prosessimallit, ja päinvastoin? Kenen organisaatiossa pitäisi vastata siitä, että prosessimallit ja arkkitehtuurikuvaukset pysyvät keskenään yhdenmukaisina?
 
 Laajuus 2–3 sivua.
 
-## Tehtävä 21 (essee)
+## Tehtävä 20 (essee)
 
 Ohjelmistorobotiikka (RPA) automatisoi tarkasti määriteltyjä työnkulkuja, kun taas tekoälyagentit voivat päättää itse, mitä tehtäviä ne suorittavat ja missä järjestyksessä. Pohdi, millaisiin prosesseihin kumpikin soveltuu. Missä kohdissa prosessia ihmisen tulisi olla mukana päätöksenteossa (*human in the loop*)? Kuka vastaa virheestä, jonka agentti tekee?
 
