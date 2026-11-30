@@ -2,8 +2,6 @@
 
 Tässä luvussa käsitellään liiketoimintaprosessien automaatiota[^hint_bpmn]. Tarkastelu keskittyy asiantuntija- ja tietotyön tehtäviin liittyviin automaatiomahdollisuuksiin, eikä esimerkiksi teollisuus- tai tuotantoautomaatioon, joilla tarkoitetaan valmistus- ja tuotantoprosessien sekä niihin liittyvien koneiden ohjaamista ja valvontaa teknologian avulla (@fig-manufacturing_line).
 
-[^hint_bpmn]: Tässä luvussa tarvitaan jonkin verran BPMN-kielen tuntemista, joten harkitse, luetko tarvittaessa ensin luvun *Mallit, mallintaminen ja Business Process Model and Notation*.
-
 ![Tuotantoteollisuuden prosessiautomaatiota (CC BY 4.0, Steve Jurvetson)](kuviot/manufacturing_line.png){#fig-manufacturing_line}
 
 Lisäksi tarkastellaan tekoälyn mahdollisuuksia prosessien kehittämisessä ja automaatiossa. Koska tekoälyratkaisujen kehitysvauhti on tällä hetkellä valtavan nopea, tarkastelu pidetään melko yleisellä tasolla.
