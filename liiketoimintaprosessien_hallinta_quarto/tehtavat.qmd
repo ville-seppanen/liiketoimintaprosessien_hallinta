@@ -91,7 +91,7 @@ Pääosin kyllä, mutta sesonkiaikoina resurssit ovat tiukoilla. Normaalikuormal
 
 ## Tehtävä 3
 
-Piirrä luvun 3 tapahtumalokiesimerkin (@tbl-tapahtumaloki) perusteella hahmotelma sydänpäivystyksen prosessikulusta. Huomaa, että lokissa on esitetty ainoastaan yksi potilastapaus. Mieti, mitä vaihtoehtoisia kulkuja prosessiin voi liittyä.
+Piirrä luvun 3 tapahtumalokiesimerkin (@tbl-tapahtumaloki) perusteella hahmotelma sydänpäivystyksen prosessikulusta. Lokissa on kolme potilastapausta, joista vain yksi on ehtinyt päättyä uloskirjaukseen. Missä kohdin tapausten kulut eroavat toisistaan, ja mitä muita vaihtoehtoisia kulkuja prosessiin voi liittyä? Pohdi myös, mitä lokista voi päätellä resurssien käytöstä ja odotusajoista.
 
 ## Tehtävä 4
 

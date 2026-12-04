@@ -369,7 +369,7 @@ Keskeyttävän ja ei-keskeyttävän tapahtuman toiminnalliset erot on esitetty s
 
 : Keskeyttävän ja ei-keskeyttävän tapahtuman erot {#tbl-keskeyttava-tapahtuma}
 
-Seuraavassa kuviossa (@fig-eventteja) on tilauskäsittelyn prosessimalli, jossa on Start Event -aloitustapahtuma, sitä seuraava tehtävä *Kerää tilauksen tuotteet*. Tähän liittyy Non-interrupting Boundary Event, joka aktivoi tehtävän *Ilmoita viivästyksestä*, mikäli kaksi vuorokautta ehtii kulua ennen kuin tuotteet on kerätty. Tämän jälkeen siirrytään tehtävään *Toimita tilaus*, jonka jälkeen prosessi päättyy End Eventiin. 
+Seuraavassa (@fig-eventteja) on tilauskäsittelyn prosessimalli, jossa on Start Event -aloitustapahtuma, sitä seuraava tehtävä *Kerää tilauksen tuotteet*. Tähän liittyy Non-interrupting Boundary Event, joka aktivoi tehtävän *Ilmoita viivästyksestä*, mikäli kaksi vuorokautta ehtii kulua ennen kuin tuotteet on kerätty. Tämän jälkeen siirrytään tehtävään *Toimita tilaus*, jonka jälkeen prosessi päättyy End Eventiin. 
 
 ![Start Event, Boundary Event ja End Event](kuviot/eventteja.png){#fig-eventteja}
 

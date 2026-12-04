@@ -1,28 +1,30 @@
 # Alkusanat {.unnumbered}
 
-Tämä kirja sopii luettavaksi kaikille, jotka haluavat ymmärtää, miten organisaatioiden toimintaa voidaan tarkastella, kuvata ja kehittää prosessien kautta. Näkökulma on tietojärjestelmätieteellinen. Prosesseja tarkastellaan liiketoiminnan ja tietotekniikan rajapinnassa: miten työ todella tehdään, millaista tietoa se tarvitsee ja tuottaa, ja miten tietojärjestelmät, automaatio ja tekoäly voivat tukea ja muuttaa työtä. Teksti ei edellytä lukijaltaan kauppatieteellis-teknistä taustaa.
+Tämä kirja sopii luettavaksi kaikille, jotka haluavat ymmärtää, miten organisaatioiden toimintaa voidaan hahmottaa, kuvata ja kehittää liiketoimintaprosessien kautta. Näkökulma on tietojärjestelmätieteellinen. Prosesseja tarkastellaan liiketoiminnan ja tietotekniikan rajapinnassa: miten työ tehdään, millaista tietoa työ tarvitsee ja tuottaa, ja miten tietojärjestelmät, automaatio ja tekoäly voivat tukea ja muuttaa työntekoa.
 
 Kirjan luvuissa vastataan seuraaviin kysymyksiin:
 
-- Johdanto (luku 1): Mistä liikeprosessien systemaattinen tarkastelu ja kehittäminen on alkanut ja kuinka prosessien rooli on muuttunut nykypäivään tultaessa?
+- Johdanto (luku 1): Mistä liiketoimintaprosessien systemaattinen tarkastelu ja kehittäminen on lähtenyt liikkeelle ja kuinka prosessien rooli on muuttunut nykypäivään tultaessa?
 - Prosessit ja liiketoimintaprosessit (luku 2): Mitä prosessit ovat, miten ydinprosessit eroavat muista prosesseista ja milloin organisaatioiden kannattaa kiinnittää prosesseihinsa huomiota?
 - Prosessitiedon kerääminen (luku 3): Kuinka prosesseista voidaan saada tietoa esimerkiksi kypsyystasoarvioinnin, Business Model Canvasin, prosessihaastattelujen ja prosessilouhinnan avulla?
-- Prosessiorganisaatio ja prosessien kehittäminen (luku 4): Mitä tarkoittavat prosessien omistajuus ja johtaminen, prosessien mittaaminen, jatkuva parantaminen ja radikaali uudistaminen ja prosessien ulkoistaminen?
+- Prosessiorganisaatio ja prosessien kehittäminen (luku 4): Mitä tarkoittavat prosessien omistajuus ja johtaminen? Mistä on kyse prosessien mittaamisessa, jatkuvassa parantamisessa ja radikaalissa uudistamisessa? Entä mitä kannattaa huomioida prosessien ulkoistamista suunniteltaessa?
 - Prosessiarkkitehtuuri (luku 5): Kuinka organisaation prosessit muodostavat hallittavan kokonaisuuden ja miten ne liittyvät kokonaisarkkitehtuuriin?
 - Prosessien mallintaminen (luku 6): Kuinka prosesseja voidaan mallintaa ja millaisia eri käyttötarkoituksia prosessimalleilla on?
-- Prosessiautomaatio ja tekoäly (luku 7): Mitä ovat työnkulkuautomaatio, ohjelmistorobotiikka, hyperautomaatio ja tekoälyn mahdollisuudet prosessien kehittämisessä ja automatisoinnissa?
+- Prosessiautomaatio ja tekoäly (luku 7): Mitä ovat työnkulkuautomaatio, ohjelmistorobotiikka ja hyperautomaatio? Mitkä ovat tekoälyn mahdollisuudet prosessien kehittämisessä ja automatisoinnissa?
 
-Kirjan voi halutessaan lukea kahtena osana. Luvut 1–5 käsittelevät liiketoimintaprosesseja, niiden hallintaa ja kehittämistä liiketoiminnan ja sen johtamisen. Aiheiden käsittely on pyritty pitämään mahdollisuuksien mukaan ei-teknisenä.
+Kirjan voi halutessaan lukea kahtena osana:
 
-Luku 6, joka on melko laaja osuus, keskittyy prosessien mallintamiseen. Jos et ole lainkaan kiinnostunut mallintamisesta, voit jättää tämän luvun vähemmälle huomiolle. Jos taas olet kiinnostunut nimenomaan mallintamisesta, voit siirtyä suoraan lukuun 6. Sitä voi käyttää myös jonkinlaisena suomenkielisenä -- ja toivottavasti kohtalaisen selkokielisenä -- BPMN-käsikirjana. Aihetta on pyritty havainnollistamaan runsailla esimerkeillä. Luvun 7 automaatioesimerkit edellyttävät jonkin verran BPMN-kielen hallintaa, joten luku 6 kannattaa lukea ennen sitä.
+Luvut 1–5 käsittelevät liiketoimintaprosesseja, niiden hallintaa ja kehittämistä osana organisaation toiminnan johtamista. Aiheiden käsittely on pyritty pitämään mahdollisuuksien mukaan ei-teknisenä.
 
-Tekstiin suositellaan kuitenkin tutustumaan kokonaisuudessaan. Kaikki luvut lopulta käsittelevät samaa aihetta, vain hieman eri näkökulmista.
+Luku 6, joka on melko laaja osuus, keskittyy prosessien mallintamiseen. Jos et ole lainkaan kiinnostunut mallintamisesta, voit jättää tämän luvun vähemmälle huomiolle. Jos taas olet kiinnostunut nimenomaan mallintamisesta, voit siirtyä suoraan tähän lukuun. Sitä voi käyttää myös jonkinlaisena suomenkielisenä -- ja toivottavasti kohtalaisen selkokielisenä -- BPMN-käsikirjana. Aihetta on pyritty havainnollistamaan runsailla esimerkeillä. Automaatiota ja tekoälyä käsittelevän luvun 7 esimerkit edellyttävät jonkin verran BPMN-kielen hallintaa, joten luku 6 kannattaa lukea ennen sitä.
 
-Luvussa 8 on harjoitustehtäviä, jotka on jaettu kahteen osaan. Yleiset tehtävät ja esseetehtävät liittyvät pääosin kirjan alkupuolen teemoihin. Toisessa osassa on BPMN-mallinnustehtäviä. Ne on ryhmitelty aiheittain. Kustakin aiheesta on ensin pienempiä harjoituksia ja niiden jälkeen hieman laajempia tehtäviä. Mallinnustehtäviin on annettu malliratkaisut, mutta yritä ratkaista tehtävä ensin itse. Huomaa myös, että hyvin harvaan tehtävään on olemassa ainoastaan yksi oikea vastaus.
+Tekstiin suositellaan kuitenkin tutustumaan kokonaisuudessaan. Kaikki luvut käsittelevät lopulta samaa aihetta, joskin eri näkökulmista.
+
+Luvussa 8 on harjoitustehtäviä, jotka on jaettu kahteen osaan. Yleiset tehtävät ja esseetehtävät liittyvät pääosin kirjan alkupuolen teemoihin. Toisessa osassa on BPMN-mallinnustehtäviä, jotka on ryhmitelty aiheittain. Kustakin aiheesta on ensin pienempiä harjoituksia ja niiden jälkeen hieman laajempia tehtäviä. Mallinnustehtäviin on annettu tekstimuotoiset malliratkaisut, mutta yritä ratkaista tehtävä ensin itse. Huomaa myös, että hyvin harvaan tehtävään on olemassa ainoastaan yksi oikea vastaus, ja oma ratkaisusi voi olla oikea, vaikka se ei vastaisikaan mallivastausta.
 
 Lopuksi luvussa 9 esitellään lyhyesti avoimia ja maksutta käytettävissä olevia ohjelmistoja prosessien kanssa työskentelyyn. Samoja ohjelmistoja on käytetty myös kirjan esimerkeissä.
 
-<!-- Lopuksi vielä kiitokset seuraaville (aakkosjärjestyksessä): Ari Kuusio, Claude Opus 5.5, Pentti Marttiin, Sara Seppänen ja Tuomas Kokko. -->
+Kiitokset (aakkosjärjestyksessä) seuraaville: Tuomas Kokko, Ari Kuusio, Pentti Marttiin ja Sara Seppänen
 
-Orivedellä XX.XX.2026
+Orivedellä 6.12.2026
 Ville Seppänen
