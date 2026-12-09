@@ -133,9 +133,9 @@ Puolistrukturoitu haastattelu on todennäköisesti yleisin muoto toteuttaa prose
 
 : Puolistrukturoidun haastattelun ominaisuudet {#tbl-puolistrukturoitu-haastattelu}
 
-> **Seuraava osuus perustuu Sara Seppäsen kanssa käytyyn keskusteluun haastatteluista prosessitiedon keräämisen keinona. Seppänen toimii pääarkkitehtina ja hänellä on runsaasti kokemusta prosessien kehittämisestä.**
+> **Seuraava osuus perustuu Sara Seppäsen kanssa käytyyn keskusteluun haastattelusta prosessitiedon keräämisen keinona. Seppänen toimii pääarkkitehtina ja hänellä on runsaasti kokemusta prosessien kehittämisestä.**
 >
-> Tulee muistaa, että haastattelujen avulla saatava tieto on aina jossain määrin subjektiivista. Haastateltaviksi voidaan valita esimerkiksi prosessien omistajia, asiantuntijoita, työntekijöitä tai sidosryhmiä, joista kukin voi tarjota prosessiin erilaisen näkökulman. 
+> Tulee muistaa, että haastattelujen avulla saatava tieto on aina jossain määrin subjektiivista. Haastateltaviksi voidaan valita esimerkiksi prosessien omistajia, asiantuntijoita, työntekijöitä tai sidosryhmiä, joista tarjoaa prosessiin erilaisen näkökulman. 
 >
 > Prosessin omistaja tuntee prosessinsa tavoitteen ja resurssit sekä sen, kuinka se liittyy organisaation muihin prosesseihin ja toimintaympäristöön. Prosessin omistajalla on kokonaiskuva prosessistaan, joten hän osaa ainakin yleisellä tasolla kertoa, mitä prosessi pitää sisällään sekä neuvoa, ketä muita on hyödyllistä haastatella.
 >
@@ -161,9 +161,9 @@ Seuraavassa esitetään kulku prosessihaastattelujen suunnittelusta tulosten lop
 >
 > 7. **Dokumentoi ja arvioi haastattelun tuottamat tiedot**. Haastattelun jälkeen muistiinpanot kirjoitetaan auki. Jos ylös on kirjattu lisäselvitystä vaativia asioita, ne selvitetään ensimmäiseksi. Mikäli haastattelun aikana on piirretty prosessimallia, sitä tarvittaessa täydennetään muistiinpanojen avulla ja malli siistitään. Muistio ja/tai prosessimalli toimitetaan haastatellulle kommentoitavaksi. Yksinkertaisimmillaan voidaan lyhyesti varmistaa, ymmärsikö haastattelija asiat oikein ja vastaako esitetty todellisuutta.
 >
-> 8. **Toteuta tarvittavat lisähaastattelut**. Haastateltava ei välttämättä osaa kertoa prosessista kuin siltä osin, mitä hänen omalla ”uimaradallaan” tapahtuu. Voi esimerkiksi olla, että prosessi on käynnistynyt jo ennen kuin haastateltu henkilö osallistuu siihen ja jatkuu sen jälkeen, kun hänen tehtävänsä ovat tulleet valmiiksi. Saattaa olla tarpeen sopia lisähaastatteluja, jotta prosessista saadaan muodostettua kokonaisvaltainen ja riittävän tarkka käsitys. Prosessin käynnistymistä, päättymistä sekä tiedon liikkumista koskevat kysymykset voivat myös paljastaa lisää prosessiin liittyviä rooleja, toimijoita sekä rajapintoja muihin prosesseihin. Mahdollista on myös, että haastattelujen perusteella tunnistetaan erilaisia tapauksia ja tehtäväkulkuja, jotka todellisuudessa ovat eri prosesseja: esimerkiksi henkilöasiakkaan ja yritysasiakkaan prosessit.
+> 8. **Toteuta tarvittavat lisähaastattelut**. Haastateltava ei välttämättä osaa kertoa prosessista kuin siltä osin, mitä hänen omalla ”uimaradallaan” tapahtuu. Voi esimerkiksi olla, että prosessi on käynnistynyt jo ennen kuin haastateltava osallistuu siihen ja jatkuu sen jälkeen, kun hänen tehtävänsä ovat tulleet valmiiksi. Saattaa olla tarpeen sopia lisähaastatteluja, jotta prosessista saadaan muodostettua kokonainen ja riittävän tarkka käsitys. <br /><br /> Prosessin käynnistymistä, päättymistä sekä tiedon liikkumista koskevat kysymykset voivat paljastaa lisää prosessiin liittyviä rooleja, toimijoita sekä rajapintoja muihin prosesseihin. Mahdollista on myös, että haastattelujen perusteella tunnistetaan tehtäväkulkuja, jotka todellisuudessa ovatkin eri prosesseja: esimerkiksi henkilöasiakkaan ja yritysasiakkaan prosessit.
 >
-> 9. **Toteuta loppukatselmointi**. Haastattelujen perusteella laadittu prosessimalli tai -mallit sekä muut prosessista kerätyt tiedot toimitetaan prosessin omistajalle, joka katselmoi ja hyväksyy lopputuloksen.
+> 9. **Toteuta loppukatselmointi**. Lopuksi haastattelujen perusteella laadittu prosessimalli sekä muut prosessista kerätyt tiedot toimitetaan prosessin omistajalle hyväksyttäväksi.
 >
 > 10. **Jatkuva parantaminen**. Katselmoitu ja hyväksytty prosessi voidaan tarvittaessa avata uudelleen tarkasteltavaksi. Prosessikatselmointi on suositeltavaa toteuttaa säännöllisesti esimerkiksi vuosikelloon sidottuna. Laadunhallinnan ja prosessien parantamisen kannalta tulee myös seurata prosessin toteumaa. Vastaako toteuma suunniteltua prosessikulkua ja vastaavatko prosessin tulokset asetettuja tavoitteita. Herätteenä uudelle tarkastelulle toimivat myös muutokset toimintaympäristössä, tietojärjestelmissä tai vaikkapa lainsäädännössä.
 
