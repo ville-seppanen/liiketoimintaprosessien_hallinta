@@ -2,7 +2,7 @@
 
 ## Mallit ja mallintaminen
 
-Käsitteet prosessimalli, prosessikaavio ja prosessin visualisointi ovat tulleet jo aiemmin vastaan. Luvun ensimmäisessä osassa tarkastellaan yleisesti, mikä malli on ja miksi malleja tehdään. Lopuksi hahmotellaan, millainen on hyvä BPMN-malli.  Prosessimallinnukseen perehdytään luvun toisessa osassa.
+Luvun aluksi tarkastellaan yleisesti, mikä malli on ja miksi malleja tehdään. Lopuksi hahmotellaan, millainen on hyvä BPMN-malli. Luvun toisessa osassa perehdytään prosessien mallintamiseen.
 
 ### Mitä mallit ovat?
 

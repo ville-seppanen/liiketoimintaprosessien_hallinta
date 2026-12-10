@@ -1,6 +1,6 @@
 # Prosessiarkkitehtuuri
 
-Prosessiarkkitehtuuri määritellään kirjallisuudessa tavallisesti liiketoimintaprosessien ja niiden keskinäisten riippuvuuksien kokonaisuudeksi [@dijkman2011road; @eid2012business], joka tarjoaa organisaatioille välineen suurien prosessikokonaisuuksien hallitsemiseksi [@gonzalez2019business]. Suuremmissa organisaatioissa prosessien määrä voi helposti liikkua useissa kymmenissä tai jopa sadoissa. Prosessiarkkitehtuurin voidaan katsoa olevan prosessiorganisaatiomuotoisen toiminnan mahdollistaja ja välttämätön perusta prosessijohtamiselle.
+Prosessiarkkitehtuuri määritellään kirjallisuudessa tavallisesti liiketoimintaprosessien ja niiden keskinäisten riippuvuuksien kokonaisuudeksi [@dijkman2011road; @eid2012business] ja se tarjoaa organisaatiolle välineen suurien prosessikokonaisuuksien hallitsemiseksi [@gonzalez2019business]. Suuremmissa organisaatioissa prosessien määrä voi helposti liikkua useissa kymmenissä tai jopa sadoissa. Prosessiarkkitehtuurin voidaan katsoa olevan prosessiorganisaatiomuotoisen toiminnan mahdollistaja ja välttämätön perusta prosessijohtamiselle.
 
 ## Prosessiarkkitehtuurin muodostaminen
 
@@ -103,6 +103,6 @@ Prosessiin kuuluvat aliprosessit voidaan esittää koostumista ilmaisevan suhtee
 
 ![Prosessi ja sen aliprosessit nested-rakenteella (ylempi) ja Composition-suhteella (alempi) esitettyinä](kuviot/am-esim6.png){#fig-am-esim6}
 
-Liiketoimintaprosessien hallinnan kannalta kokonaisarkkitehtuuri-informaation merkittävin hyöty perustuu sen kattamien kohteiden ja näkökulmien monipuolisuuteen sekä kykyyn esittää niiden välisiä suhteita ja riippuvuuksia. Esimerkiksi prosessikarttaa voitaisiin rikastaa riippuvuussuhteiden kautta muodostuvalla informaatiolla (@fig-am-esim7): Mihin strategisiin tavoitteisiin prosessit liittyvät? Mitkä ovat kriittisten prosessien käyttämien järjestelmien elinkaarien tilat? Mitkä prosesseista käyttävät pilvipalvelujen resursseja? Sijaitsevatko jotkin palveluista Euroopan talousalueen ulkopuolella?
+Liiketoimintaprosessien hallinnan kannalta kokonaisarkkitehtuuri-informaation merkittävin hyöty perustuu sen kattamien kohteiden ja näkökulmien monipuolisuuteen sekä kykyyn esittää niiden välisiä suhteita ja riippuvuuksia. Esimerkiksi prosessikarttaa voitaisiin rikastaa riippuvuussuhteiden kautta muodostuvalla informaatiolla (@fig-am-esim7): Mihin strategisiin tavoitteisiin prosessit liittyvät? Mitkä ovat kriittisten prosessien käyttämien järjestelmien elinkaarien tilat? Mitkä prosesseista käyttävät pilvipalvelujen resursseja? Sijaitsevatko jotkin prosessien käyttämistä palveluista Euroopan talousalueen ulkopuolella?
 
 ![Prosessien palvelevuuden liikennevaloanalyysi KA-informaation avulla tuotettuna](kuviot/am-esim7.png){#fig-am-esim7}

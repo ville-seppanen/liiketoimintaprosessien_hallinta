@@ -14,7 +14,7 @@ Seuraavassa esitellään lyhyesti työvälineet, joita kirjan esimerkeissä on k
 
 Camundasta on myös verkkoselaimessa toimiva Web Modeler. Web Modelerilla tehdyt mallit tallentuvat pilveen ja ne voidaan jakaa muille valituille käyttäjille.
 
-## Token Simulation
+### Token Simulation
 
 Prosessimallin toimintaa voi olla vaikea hahmottaa pelkästään kuvaa katsomalla, varsinkin jos mallissa on rinnakkaisia polkuja, tapahtumia tai monimutkaisia portteja. *Token Simulation* on bpmn.io-projektin kehittämä apuväline, jolla prosessin kulkua voi seurata animaationa: prosessin käynnistävästä tapahtumasta lähtee liikkeelle merkki (*token*), joka kulkee prosessin läpi järjestysvirtoja pitkin. Porteissa voit itse valita, mihin suuntaan merkki jatkaa, ja rinnakkaisissa haaroissa näet, miten merkki jakautuu ja yhdistyy uudelleen. Sen avulla voit testata, toimiiko mallisi kuten olit ajatellut -- päättyykö se oikein kaikissa vaihtoehtoisissa kuluissa vai jääkö prosessi esimerkiksi jumiin jonkin portin kohdalle.
 

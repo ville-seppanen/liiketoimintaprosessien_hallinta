@@ -46,7 +46,7 @@ format:
     lightbox: true              # kuvan saa auki klikkaamalla
     toc: true
     toc-title: "Tässä luvussa"
-    toc-depth: 4
+    toc-depth: 5
     number-depth: 4
 
   pdf:
