@@ -1,10 +1,10 @@
 # Prosessiarkkitehtuuri
 
-Prosessiarkkitehtuuri määritellään kirjallisuudessa tavallisesti liiketoimintaprosessien ja niiden keskinäisten riippuvuuksien kokonaisuudeksi [@dijkman2011road; @eid2012business], joka tarjoaa organisaatioille välineen suurien prosessikokonaisuuksien hallitsemiseksi [@gonzalez2019business]. Suuremmissa organisaatioissa prosessien määrä voi helposti liikkua useissa kymmenissä tai jopa sadoissa.
-
-Prosessiarkkitehtuurin voidaan katsoa olevan prosessiorganisaatiomuotoisen toiminnan mahdollistaja ja välttämätön perusta prosessijohtamiselle. Prosessiarkkitehtuurin laadinta alkaa prosessien tunnistamisella ja ymmärtämisellä. Ensimmäiseksi organisaation toimintalogiikka tai ansaintamalli jäsennellään prosesseiksi ja niiden muodostamaksi verkostoksi esimerkiksi prosessihierarkian muotoon. Apuvälineenä voidaan käyttää vaikkapa edellä esiteltyä Business Model Canvasia.
+Prosessiarkkitehtuuri määritellään kirjallisuudessa tavallisesti liiketoimintaprosessien ja niiden keskinäisten riippuvuuksien kokonaisuudeksi [@dijkman2011road; @eid2012business], joka tarjoaa organisaatioille välineen suurien prosessikokonaisuuksien hallitsemiseksi [@gonzalez2019business]. Suuremmissa organisaatioissa prosessien määrä voi helposti liikkua useissa kymmenissä tai jopa sadoissa. Prosessiarkkitehtuurin voidaan katsoa olevan prosessiorganisaatiomuotoisen toiminnan mahdollistaja ja välttämätön perusta prosessijohtamiselle.
 
 ## Prosessiarkkitehtuurin muodostaminen
+
+Prosessiarkkitehtuurin laadinta alkaa prosessien tunnistamisella ja niiden ymmärtämisellä. Ensimmäiseksi organisaation toimintalogiikka tai liiketoimintamalli jäsennellään prosesseiksi ja niiden muodostamaksi verkostoksi, esimerkiksi prosessihierarkian muotoon.
 
 Dijkman ym. [-@dijkman2011road] ovat koonneet lähestymistapoja prosessiarkkitehtuurin jäsentämiseksi. Näistä ensimmäinen (*Goal-based*) perustuu liiketoiminnan tavoitteisiin ja tavoitteiden suhteisiin, ja prosessit tunnistetaan ja johdetaan niiden perusteella. Tavoitelähtöinen tapa mahdollistaa prosessien tarvelähtöisen arvioinnin: miksi jotain prosessia tarvitaan vai tarvitaanko sitä ollenkaan.
 
