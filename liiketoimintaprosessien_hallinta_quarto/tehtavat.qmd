@@ -1,10 +1,14 @@
 # Harjoitustehtäviä
 
+Tehtävät 1-20 ovat pohdintaa ja ongelmanratkontaa vaativia. Ne liittyvät pääasioissaan lukuihin 1-5. Tehtävät 21 ja siitä eteenpäin littyvät BPMN-mallintamiseen. Aluksi on pienempiä, ja ehkä helpompia, tehtäviä, lopuksi muutama laajempi ja prosessimallintamisen teemoja kokoava tehtävä. 
+
 ## Tehtävä 1
 
 Jos tunnemme riittävän tarkasti prosessikulun, jolla yritys lähettää vuosittain 3 500 asiakkaalleen toimitusjohtajan käsin kirjaileman joulutervehdyksen postikortilla, tiedämme, että yhdeltä työntekijältä kuluu postimerkkien liimaamiseen noin 35 000 sekuntia eli noin 9 tuntia 45 minuuttia. Sopivan lyhyine taukoineen tämä vastaa noin puoltatoista työpäivää. Jos postimerkkien liimaamiseen osallistuisikin neljä työntekijää, olisi urakka hoidettu noin 2,5 tunnissa. Säästäisimme aikaa, mutta nyt yksi prosessin vaihe sitoisi neljä työntekijää eli kuluttaisi hetkellisesti neljä kertaa enemmän henkilöstöresurssia. Vaiheen tarvitsemat henkilötyötunnit säilyisivät kokonaisuudessaan kuitenkin tietysti suurin piirtein ennallaan. 
 
-Joulukorttiprosessiasiantuntija saattaisi tässä vaiheessa myös harkita sellaisia joulukortteja, joiden postimaksu on valmiiksi maksettu. Yrityksen logolla varustettu joulukortti maksaa 50 senttiä ja siihen postimerkki 1,50 euroa. Näin ollen yksi postitusvalmis kortti postimerkkeineen maksaa kaksi euroa ja koko 3 500 kortin nippu 7 000 euroa. Punaisen Ristin joulukortti, jossa postimaksu on valmiiksi maksettu, maksaa 3,40 euroa kappaleelta, joten kortit maksaisivat yhteensä 11 900 euroa. Postimerkit itse liimaamalla yritys siis säästäisi joulukorteissa ja postimerkeissä vuosittain 4 900 euroa. Ei tule kuitenkaan unohtaa postimerkkien liimaamiseen kuluvaa työaikaa, joka oli siis vajaat kymmenen tuntia.
+Joulukorttiprosessiasiantuntija saattaisi tässä vaiheessa myös harkita sellaisia joulukortteja, joiden postimaksu on valmiiksi maksettu. Yrityksen logolla varustettu joulukortti maksaa 50 senttiä ja siihen postimerkki 1,50 euroa[^merkki]. Näin ollen yksi postitusvalmis kortti postimerkkeineen maksaa kaksi euroa ja koko 3 500 kortin nippu 7 000 euroa. Punaisen Ristin joulukortti, jossa postimaksu on valmiiksi maksettu, maksaa 3,40 euroa kappaleelta, joten kortit maksaisivat yhteensä 11 900 euroa. Postimerkit itse liimaamalla yritys siis säästäisi joulukorteissa ja postimerkeissä vuosittain 4 900 euroa. Ei tule kuitenkaan unohtaa postimerkkien liimaamiseen kuluvaa työaikaa, joka oli siis vajaat kymmenen tuntia.
+
+[^merkki]: Postimerkkien hinnat ovat melkoisesti nousseet tehtävänannon kirjoittamisen jälkeen. Käytä kuitenkin tehtävänannossa kerrottuja summia.
 
 Jos olisimme mittaroineet aiempien vuosien joulukorttiprosessia erityisen tarkasti, saattaisimme myös tietää, kuinka moni postimerkki repeää vihkosta irrotettaessa liimauskelvottomaan kuntoon, kuinka moni joulukortti on ollut vekillä jo saapuessaan tai ruttaantuu merkkien liimaamisen aikana ja niin edelleen. Nämä ja monet muut tiedot, tai jonkinlaiset arviot niistä, voisimme myös syöttää prosessisimulaattoriin optimaalista tehokkuutta etsittäessä.
 
@@ -14,14 +18,16 @@ Ja mikäli prosessiasiantuntijamme ei olisi vielä saanut tarpeekseen, voisi hä
 
 Pohdi edellisen perusteella seuraavia kysymyksiä:
 
-- Mitkä ovat prosessin kriittiset vaiheet ja mahdolliset pullonkaulat?
-- Miten vaiheiden ajoitus ja resursointi vaikuttavat koko prosessin läpimenoaikaan?
+- Mitkä ovat prosessin kriittiset tehtävät ja mahdolliset pullonkaulat?
+- Miten tehtävien ajoitus ja resursointi vaikuttavat koko prosessin läpimenoaikaan?
 - Milloin on perusteltua käyttää useampia työntekijöitä yhden työntekijän pidemmän suorituksen sijaan?
 - Miten mittaisit, tuottaako prosessi yritykselle arvoa?
 
 ## Tehtävä 2
 
-Seuraavassa on esimerkki asiakastilauksia käsittelevässä roolissa työskentelevän henkilön haastattelusta. Haastattelu liittyy elektroniikkatuotteita myyvän verkkokaupan tilauskäsittelyprosessiin. Tutustu haastattelun transkriptioon ja laadi vuokaavio tai BPMN-malli prosessin nykytilasta. Nosta esille tunnistettavat kehittämiskohteet ja mieti, miten niihin voitaisiin reagoida.
+Tehtävä liittyy prosessitiedonkeruuseen ja prosessihaastatteluun. Tehtävä kannattaa lukea läpi, mutta tehdä vasta kun olet tutustunut lukuun *6 Mallit, mallintaminen ja Business Process Model and Notation*.
+
+Seuraavassa on esimerkki asiakastilauksia käsittelevässä tehtävässä työskentelevän henkilön haastattelusta. Haastattelu liittyy elektroniikkatuotteita myyvän verkkokaupan tilauskäsittelyprosessiin. Tutustu haastattelun transkriptioon ja laadi vuokaavio tai BPMN-malli prosessin nykytilasta. Nosta esille tunnistettavat kehittämiskohteet ja mieti, miten niihin voitaisiin reagoida.
 
 **Milloin prosessi käynnistyy tai mikä sen käynnistää?**
 
@@ -99,7 +105,7 @@ Kuvitellaan tilanne, jossa erään kunnan viranomaisen rakennuslupia käsittelev
 
 ## Tehtävä 5
 
-Seuraavassa BPMN-mallissa esitetään perunankuorinnan prosessi. Millä mittareilla tätä prosessia voisi arvioida? Entä liittyykö prosessiin hukkaa ja voisiko prosessia jollain tavalla kehittää?
+Seuraavassa BPMN-mallissa esitetään perunankuorinnan prosessi. Millä mittareilla tätä prosessia voisi arvioida? Entä liittyykö prosessiin hukkaa ja voisiko prosessia jollain tavalla parantaa?
 
 ![Perunankuorinnan prosessi](kuviot/perunankuorinta.svg){#fig-perunankuorinta-teht}
 
@@ -167,9 +173,11 @@ Laske uuden työntekijän rekrytoinnin prosessille kunkin tehtävän ES-, EF-, L
 
 ## Tehtävä 13
 
-Anna tehtävän 2 haastattelutranskriptio jollekin kielimallille ja pyydä sitä tunnistamaan prosessin vaiheet, roolit, päätöskohdat sekä virhe- ja poikkeustilanteet. Vertaa tulosta omaan ratkaisuusi. Mitä kielimalli tunnisti oikein, mitä se jätti huomiotta ja mitä se keksi, vaikka sitä ei aineistossa ollut? Jos mahdollista, tee sama kahdella eri kielimallilla ja vertaa niiden tuloksia keskenään.
+Anna tehtävän 2 haastattelutranskriptio jollekin kielimallille ja pyydä sitä tunnistamaan prosessin vaiheet, roolit, päätöskohdat sekä virhe- ja poikkeustilanteet. Vertaa tulosta omaan ratkaisuusi. Mitä kielimalli tunnisti oikein, mitä se jätti huomiotta ja hallusinoiko se jotain?
 
 ## Tehtävä 14
+
+Tehtävään kannattaa palata, kun ole tehnyt luvun *6 Mallit, mallintaminen ja Business Process Model and Notation* tehtäviä.
 
 Anna jokin tekemäsi monimutkaisempi BPMN-malli kielimallille joko kuvana tai .bpmn-tiedostona (BPMN XML) ja pyydä sitä arvioimaan mallin oikeellisuutta ja ymmärrettävyyttä Mendlingin ym. [-@mendling2010seven] seitsemän mallinnusohjeen (7PMG) valossa. Tarkista arvio itse: mitkä kielimallin huomioista pitivät paikkansa ja mitkä olivat virheellisiä? Kuinka paljon työtä arvion tarkistaminen vaati verrattuna siihen, että olisit arvioinut mallin itse? Jos mahdollista, tee sama kahdella eri kielimallilla ja vertaa tuloksia.
 
@@ -199,11 +207,15 @@ Laajuus 2–3 sivua.
 
 ## Tehtävä 19 (essee)
 
-BPMN-mallit kuvaavat prosessin työnkulun tarkasti, mutta eivät juurikaan kerro, mihin prosessi liittyy organisaation kokonaisuudessa. Pohdi kokonaisarkkitehtuurin ja ArchiMaten roolia prosessien hallinnassa. Millaisiin kysymyksiin arkkitehtuurimallit vastaavat paremmin kuin prosessimallit, ja päinvastoin? Kenen organisaatiossa pitäisi vastata siitä, että prosessimallit ja arkkitehtuurikuvaukset pysyvät keskenään yhdenmukaisina?
+Vastaa vasta luettuasi luvut 6 ja 7.
+
+BPMN-mallit kuvaavat prosessin työnkulun tarkasti, mutta eivät juurikaan kerro, mihin prosessi liittyy organisaation kokonaisuudessa. Pohdi kokonaisarkkitehtuurin ja ArchiMaten roolia prosessien hallinnassa. Millaisiin kysymyksiin arkkitehtuurimallit vastaavat paremmin kuin prosessimallit, ja päinvastoin? Kenen -- tai minkä -- organisaatiossa pitäisi vastata siitä, että prosessimallit ja arkkitehtuurikuvaukset pysyvät keskenään yhdenmukaisina?
 
 Laajuus 2–3 sivua.
 
 ## Tehtävä 20 (essee)
+
+Vastaa vasta luettuasi luvut 6 ja 7.
 
 Ohjelmistorobotiikka (RPA) automatisoi tarkasti määriteltyjä työnkulkuja, kun taas tekoälyagentit voivat päättää itse, mitä tehtäviä ne suorittavat ja missä järjestyksessä. Pohdi, millaisiin prosesseihin kumpikin soveltuu. Missä kohdissa prosessia ihmisen tulisi olla mukana päätöksenteossa (*human in the loop*)? Kuka vastaa virheestä, jonka agentti tekee?
 
@@ -211,9 +223,9 @@ Laajuus 2-3 sivua.
 
 ## BPMN-mallinnustehtäviä
 
-Tämän osion tehtävät keskittyvät BPMN-mallintamiseen. Ne on ryhmitelty aiheittain, ja kunkin aiheen sisällä lyhyet harjoitukset ovat ensin. Lyhyissä tehtävissä keskitytään yhteen tai muutamaan BPMN-kielen piirteeseen, ja yhden tehtävän tekemiseen kuluu tyypillisesti 5–15 minuuttia. Laajemmiksi merkityt tehtävät vaativat enemmän aikaa ja yhdistelevät useampia piirteitä. Mallit voi piirtää paperille, Camunda Modelerilla tai Draw.io:lla, ja Token Simulationilla voit testata, toimiiko mallisi niin kuin olit ajatellut.
+Tämän osion tehtävät keskittyvät BPMN-mallintamiseen. Ne on ryhmitelty aiheittain, ja kunkin aiheen sisällä on ensin lyhyempiä harjoituksia. Lyhyissä tehtävissä keskitytään yhteen tai muutamaan BPMN-kielen piirteeseen, ja yhden tehtävän tekemiseen kuluu tyypillisesti 5–15 minuuttia. Laajemmiksi merkityt tehtävät vaativat enemmän aikaa ja yhdistelevät mallintamiskielen useampia ominaisuuksia. Voit käyttää haluamiasi mallinnusvälineitä, mutta mallit on suositeltavaa piirtää Camunda Modelerilla. Token Simulationilla voit testata, toimiiko mallisi niin kuin olit ajatellut.
 
-Jokaisen tehtävän perässä on sanallinen malliratkaisu. Yritä ratkaista tehtävä ensin itse. Huomaa, että useimpiin tehtäviin on useampia oikeita ratkaisuja.
+Jokaisen tehtävän perässä on sanallinen malliratkaisu. Yritä kuitenkin ratkaista tehtävä ensin itse. Huomaa, että useimpiin tehtäviin on useampia oikeita ratkaisuja ja malliratkaisujen joukossa saattaa olla yllättäviä "tekoälyansoja".
 
 ### Tehtävät, tapahtumat ja järjestysvirrat
 
