@@ -16,7 +16,7 @@ Kirjan voi halutessaan lukea kahtena osana:
 
 Luvut 1–5 käsittelevät liiketoimintaprosesseja, niiden hallintaa ja kehittämistä osana organisaation toiminnan johtamista. Aiheiden käsittely on pyritty pitämään mahdollisuuksien mukaan ei-teknisenä.
 
-Luku 6, joka on melko laaja osuus, keskittyy prosessien mallintamiseen. Jos et ole lainkaan kiinnostunut mallintamisesta, voit jättää tämän luvun vähemmälle huomiolle. Jos taas olet kiinnostunut nimenomaan mallintamisesta, voit siirtyä suoraan tähän lukuun. Sitä voi käyttää myös jonkinlaisena suomenkielisenä -- ja toivottavasti kohtalaisen selkokielisenä -- BPMN-käsikirjana. Aihetta on pyritty havainnollistamaan runsailla esimerkeillä. Automaatiota ja tekoälyä käsittelevän luvun 7 esimerkit edellyttävät jonkin verran BPMN-kielen hallintaa, joten luku 6 kannattaa lukea ennen sitä.
+Luku 6, joka on melko laaja osuus, keskittyy prosessien mallintamiseen. Jos et ole lainkaan kiinnostunut mallintamisesta, voit jättää tämän luvun vähemmälle huomiolle. Jos taas olet kiinnostunut nimenomaan mallintamisesta, voit siirtyä suoraan tähän lukuun. Sitä voi käyttää myös jonkinlaisena suomenkielisenä -- ja toivottavasti kohtalaisen selkokielisenä -- BPMN-käsikirjana. Aiheita on pyritty havainnollistamaan runsailla esimerkeillä. Automaatiota ja tekoälyä käsittelevän luvun 7 esimerkit edellyttävät jonkin verran BPMN-kielen hallintaa, joten luku 6 kannattaa lukea ennen sitä.
 
 Tekstiin suositellaan kuitenkin tutustumaan kokonaisuudessaan. Kaikki luvut käsittelevät lopulta samaa aihetta, joskin eri näkökulmista.
 
@@ -24,7 +24,7 @@ Luvussa 8 on harjoitustehtäviä, jotka on jaettu kahteen osaan. Yleiset tehtäv
 
 Lopuksi luvussa 9 esitellään lyhyesti avoimia ja maksutta käytettävissä olevia ohjelmistoja prosessien kanssa työskentelyyn. Samoja ohjelmistoja on käytetty myös kirjan esimerkeissä.
 
-Kiitokset (aakkosjärjestyksessä) seuraaville: Tuomas Kokko, Ari Kuusio, Pentti Marttiin ja Sara Seppänen
+Kiitokset seuraaville henkilöille sisällön tuottamiseen osallistumisesta: Sara Seppänen (prosessihaastattelut), Ari Kuusio (prosessien ulkoistaminen), Tuomas Kokko ja Pentti Marttiin (kriittisen polun menetelmä).
 
-Orivedellä 6.12.2026
+Orivedellä 19.12.2026
 Ville Seppänen

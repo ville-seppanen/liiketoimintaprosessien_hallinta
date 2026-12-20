@@ -1,0 +1,18 @@
+---
+title: "Anna palautetta"
+---
+
+Onko jokin asia esitetty epäselvästi? Käsitelläänkö jotain aihetta liian laveasti tai suppeasti? Onko tekstin rakenne epälooginen? Löysitkö virheen? Kerro, kiitos!
+
+```{=html}
+<form action="https://formspree.io/f/mdezljal" method="POST">
+  <p><label>Nimi (vapaaehtoinen)<br>
+    <input type="text" name="nimi"></label></p>
+  <p><label>Sähköposti (jos haluat vastauksen)<br>
+    <input type="email" name="email"></label></p>
+  <p><label>Palaute<br>
+    <textarea name="viesti" rows="8" required></textarea></label></p>
+  <input type="text" name="_gotcha" style="display:none">
+  <button type="submit">Lähetä</button>
+</form>
+```

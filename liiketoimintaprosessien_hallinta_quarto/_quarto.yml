@@ -1,10 +1,12 @@
 project:
   type: book
+  render: 
+    - "*.qmd"
 
 book:
   title: "Liiketoimintaprosessit -- hallinta, mallintaminen, tietojärjestelmät ja automaatio"
   author: "Ville Seppänen"
-  date: "11/18/2026"
+  date: "12/20/2026"
   chapters:
     - index.qmd
     - johdanto.qmd
@@ -15,9 +17,11 @@ book:
     - bpmn_ja_prosessien_kuvaaminen.qmd
     - prosessiautomaatio.qmd
     - tehtavat.qmd
-    - tyovalineita.qmd
     - references.qmd
-
+  appendices: 
+    - tyovalineita.qmd
+    - palaute.qmd
+  
 bibliography: references.bib
 
 # Kieli ja viittaukset
