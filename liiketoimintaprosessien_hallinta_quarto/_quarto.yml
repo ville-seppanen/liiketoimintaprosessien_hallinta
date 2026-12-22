@@ -6,7 +6,7 @@ project:
 book:
   title: "Liiketoimintaprosessit -- hallinta, mallintaminen, tietojärjestelmät ja automaatio"
   author: "Ville Seppänen"
-  date: "12/20/2026"
+  date: "12/22/2026"
   chapters:
     - index.qmd
     - johdanto.qmd
