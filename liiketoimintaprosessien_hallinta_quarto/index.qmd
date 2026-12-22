@@ -22,7 +22,7 @@ Tekstiin suositellaan kuitenkin tutustumaan kokonaisuudessaan. Kaikki luvut käs
 
 Luvussa 8 on harjoitustehtäviä, jotka on jaettu kahteen osaan. Yleiset tehtävät ja esseetehtävät liittyvät pääosin kirjan alkupuolen teemoihin. Toisessa osassa on BPMN-mallinnustehtäviä, jotka on ryhmitelty aiheittain. Kustakin aiheesta on ensin pienempiä harjoituksia ja niiden jälkeen hieman laajempia tehtäviä. Mallinnustehtäviin on annettu tekstimuotoiset malliratkaisut, mutta yritä ratkaista tehtävä ensin itse. Huomaa myös, että hyvin harvaan tehtävään on olemassa ainoastaan yksi oikea vastaus, ja oma ratkaisusi voi olla oikea, vaikka se ei vastaisikaan mallivastausta.
 
-Lopuksi luvussa 9 esitellään lyhyesti avoimia ja maksutta käytettävissä olevia ohjelmistoja prosessien kanssa työskentelyyn. Samoja ohjelmistoja on käytetty myös kirjan esimerkeissä.
+Lopuksi liitteessä esitellään lyhyesti avoimia ja maksutta käytettävissä olevia ohjelmistoja prosessien kanssa työskentelyyn. Samoja ohjelmistoja on käytetty myös kirjan esimerkeissä.
 
 Kiitokset seuraaville henkilöille sisällön tuottamiseen osallistumisesta: Sara Seppänen (prosessihaastattelut), Ari Kuusio (prosessien ulkoistaminen), Tuomas Kokko ja Pentti Marttiin (kriittisen polun menetelmä).
 
